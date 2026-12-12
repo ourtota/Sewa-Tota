@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sewa Tota Cafe &amp; Resto + Kolam Renang — Rp60 Juta/Tahun, Paket 5 Tahun</title>
+<meta name="description" content="Website resmi penyewaan Tota Cafe & Resto dan Kolam Renang Tota. Paket sewa 5 tahun: Rp60 juta/tahun flat, total Rp300 juta di muka + deposit Rp15 juta. Luas ±2.300 m², inventaris ikut terpakai.">
+<link rel="icon" href="assets/cafe-logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--navy2:#12325E;--gold:#FFC531;--gold2:#F5A623;--green:#1FA855;--ink:#16233A;--muted:#5A6B84;--bg:#F6F8FC;--card:#fff;--line:#E2E9F4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Open Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3,.pj{font-family:'Plus Jakarta Sans',sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:50;background:rgba(11,31,58,.96);backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;gap:12px;padding:10px 0}
+.nav img{width:42px;height:42px;border-radius:50%;object-fit:cover;background:#fff}
+.nav b{color:#fff;font-family:'Plus Jakarta Sans';font-size:17px;line-height:1.2}
+.nav small{display:block;color:#BFD2EE;font-weight:600;font-size:11.5px}
+.nav .sp{flex:1}
+.nav a{color:#DCE8FA;text-decoration:none;font-weight:700;font-size:13.5px;margin-left:16px}
+@media(max-width:640px){.nav a.hideS{display:none}}
+.hero{background:linear-gradient(150deg,var(--navy) 0%,var(--navy2) 62%,#1B4A7A 100%);color:#fff;padding:44px 0 40px}
+.badge{display:inline-block;background:var(--gold);color:#3A2A00;font-weight:800;font-size:12.5px;letter-spacing:.6px;padding:6px 14px;border-radius:999px;text-transform:uppercase}
+.hero h1{font-size:clamp(28px,5.4vw,46px);line-height:1.15;margin:16px 0 10px}
+.hero h1 .g{color:var(--gold)}
+.hero p.lead{color:#D7E5F7;font-size:clamp(15px,2.4vw,18px);max-width:720px}
+.hero-grid{display:grid;gap:22px;margin-top:26px}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.15fr .85fr;align-items:start}}
+.price{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.price .lbl{font-weight:800;color:var(--muted);font-size:12.5px;letter-spacing:.6px;text-transform:uppercase}
+.price .rp{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(34px,6vw,46px);color:var(--navy);line-height:1.1}
+.price .rp span{font-size:17px;color:var(--muted);font-weight:700}
+.price ul{list-style:none;margin:14px 0 18px}
+.price li{padding:7px 0;border-top:1px dashed var(--line);font-size:14.5px}
+.price li b{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font-family:'Plus Jakarta Sans';font-weight:800;font-size:15px;padding:14px 22px;border-radius:14px;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#3A2A00;width:100%}
+.btn-wa{background:var(--green);color:#fff;width:100%}
+.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45)}
+.btn-navy{background:var(--navy);color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.fact{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:700}
+section{padding:42px 0 8px}
+.kicker{color:var(--gold2);font-weight:800;font-size:12.5px;letter-spacing:1px;text-transform:uppercase}
+h2{font-size:clamp(23px,4vw,32px);color:var(--navy);margin:6px 0 8px;line-height:1.25}
+.sub{color:var(--muted);max-width:760px}
+.grid{display:grid;gap:16px;margin-top:22px}
+@media(min-width:760px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{color:var(--navy);font-size:17px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:14.5px}
+.card .big{font-family:'Plus Jakarta Sans';font-weight:800;font-size:30px;color:var(--navy)}
+.photos{display:grid;gap:16px;margin-top:22px}
+@media(min-width:760px){.photos{grid-template-columns:1fr 1fr}}
+figure{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+figure img{width:100%;height:260px;object-fit:cover;display:block}
+figcaption{padding:13px 16px;font-size:13.5px;color:var(--muted)}
+figcaption b{color:var(--ink)}
+ul.tick{list-style:none;margin-top:8px}
+ul.tick li{padding:6px 0 6px 28px;position:relative;font-size:14.5px;color:var(--muted)}
+ul.tick li::before{content:"✓";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:#E7F6EC;color:#137A3E;font-weight:800;font-size:12px;display:flex;align-items:center;justify-content:center}
+ul.tick li b{color:var(--ink)}
+.note{background:#FFF7E0;border:1.5px solid #F2D98C;border-radius:16px;padding:16px 18px;font-size:14px;color:#6B5510;margin-top:20px}
+.demand{background:linear-gradient(140deg,var(--navy),var(--navy2));border-radius:22px;color:#fff;padding:28px;margin-top:22px}
+.demand h3{font-size:21px;margin-bottom:8px}
+.demand p{color:#D7E5F7;font-size:14.5px;max-width:780px}
+.dnums{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px;text-align:center}
+.dnums div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:16px 6px}
+.dnums b{display:block;font-family:'Plus Jakarta Sans';font-size:clamp(22px,4.5vw,34px);color:var(--gold)}
+.dnums span{font-size:12px;color:#C9DBF3;font-weight:700}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:12px}
+summary{font-family:'Plus Jakarta Sans';font-weight:800;color:var(--navy);cursor:pointer;font-size:15.5px}
+details p{color:var(--muted);font-size:14.5px;margin-top:8px}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;margin-top:22px}
+form label{display:block;font-family:'Plus Jakarta Sans';font-weight:800;color:var(--navy);font-size:14px;margin:16px 0 6px}
+form label:first-of-type{margin-top:0}
+.req{color:#C0392B;font-size:11px;letter-spacing:.5px}
+input,textarea,select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:15px;background:#FBFCFE}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);border-color:var(--gold2)}
+.summary{background:var(--bg);border:1.5px dashed #C4D3E8;border-radius:14px;padding:14px 16px;white-space:pre-wrap;font-size:13.5px;color:var(--muted);margin:18px 0}
+.val{display:none;background:#FFE1E1;border:1.5px solid #F3B3AE;color:#8C1D12;border-radius:12px;padding:11px 14px;font-size:14px;font-weight:700;margin-top:14px}
+.ok{display:none;background:#E7F6EC;border:1.5px solid #9ADBB2;color:#14532D;border-radius:12px;padding:12px 14px;font-size:14.5px;font-weight:700;margin-top:14px}
+.show{display:block!important}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.cta-row .btn{flex:1;min-width:220px}
+footer{background:var(--navy);color:#BFD2EE;margin-top:52px;padding:34px 0 90px;font-size:13.5px}
+footer b{color:#fff;font-family:'Plus Jakarta Sans'}
+.floatwa{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--green);color:#fff;text-decoration:none;font-family:'Plus Jakarta Sans';font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.3);font-size:14.5px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <img src="assets/cafe-logo.webp" alt="Logo Tota Cafe &amp; Resto">
+    <div><b>Sewa Tota</b><small>Website Resmi Penyewaan Tota</small></div>
+    <div class="sp"></div>
+    <a class="hideS" href="#paket">Paket Sewa</a>
+    <a class="hideS" href="#cakupan">Cakupan</a>
+    <a class="hideS" href="#inventaris">Inventaris</a>
+    <a href="#minat">Saya Minat</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">Disewakan — Paket Jangka Panjang 5 Tahun</span>
+    <h1>Tota Cafe &amp; Resto<br>+ Kolam Renang <span class="g">Disewakan</span></h1>
+    <p class="lead">Ambil alih operasional café, resto, dan kolam renang kami dalam satu paket sewa jangka panjang. Luas total ±2.300 m², inventaris usaha ikut terpakai, harga flat tanpa kenaikan selama 5 tahun.</p>
+    <div class="hero-grid">
+      <div>
+        <div class="facts">
+          <span class="fact">±2.300 m²</span>
+          <span class="fact">Café &amp; Resto + Kolam Renang</span>
+          <span class="fact">Inventaris Ikut Terpakai</span>
+          <span class="fact">Flat 5 Tahun</span>
+          <span class="fact">Sejak Juli 2022</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-ghost" href="https://goo.gl/maps/7PivqmcxytUTyKHk8" target="_blank" rel="noopener">Lihat di Google Maps ↗</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/tota_caferesto/" target="_blank" rel="noopener">Instagram @tota_caferesto ↗</a>
+        </div>
+      </div>
+      <div class="price" id="paket">
+        <div class="lbl">Harga Sewa</div>
+        <div class="rp">Rp60 juta<span> / tahun</span></div>
+        <ul>
+          <li><b>Flat 5 tahun</b> tanpa kenaikan — setara <b>Rp5 juta/bulan</b></li>
+          <li>Total <b>Rp300 juta</b> dibayar lunas di muka saat serah terima</li>
+          <li>Deposit <b>Rp15 juta</b> (setara 3 bulan)</li>
+          <li>Biaya operasional selama masa sewa ditanggung penyewa</li>
+        </ul>
+        <a class="btn btn-gold" href="#minat">Saya Minat Sewa</a>
+        <div style="height:10px"></div>
+        <a class="btn btn-wa" href="https://wa.me/6281398020968?text=Halo%20Admin%20Sewa%20Tota%2C%20saya%20mau%20minta%20dokumen%20PDF%20Penawaran%20%26%20Estimasi%20Sewa%20dan%20Rancangan%20Kontrak%20Sewa%20Tota%20Cafe%20%26%20Resto." target="_blank" rel="noopener">Minta PDF Penawaran via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="cakupan">
+  <div class="wrap">
+    <div class="kicker">Luas &amp; Cakupan</div>
+    <h2>Satu Paket, Dua Area Usaha</h2>
+    <p class="sub">Café &amp; resto dan kolam renang berada dalam satu kawasan yang sama — tamu bisa makan, merayakan acara, dan berenang dalam satu kunjungan keluarga.</p>
+    <div class="grid c3">
+      <div class="card"><div class="big">±1.100 m²</div><h3>Tanah Atas — Café &amp; Resto</h3><p>Bangunan café &amp; resto Tota, beroperasi sejak Juli 2022 dengan masakan Asian halal “Your Personal Taste”.</p></div>
+      <div class="card"><div class="big">±1.200 m²</div><h3>Tanah Bawah — Kolam Renang</h3><p>Area kolam renang keluarga. Saat ini non-operasional; penyewa boleh memperbaikinya dan mengaktifkannya kembali atas biaya sendiri.</p></div>
+      <div class="card"><div class="big">±2.300 m²</div><h3>Total Kawasan</h3><p>Seluruh kawasan disewakan sebagai satu paket jangka panjang 5 tahun — bukan disewakan terpisah per bagian.</p></div>
+    </div>
+    <div class="photos">
+      <figure>
+        <img src="assets/pool-logo.webp" alt="Foto asli kolam renang Tota dengan gazebo dan pohon kelapa di sekelilingnya" loading="lazy">
+        <figcaption><b>Kolam Renang Tota</b> — foto asli kolam kami dengan gazebo dan pohon kelapa di sekelilingnya.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/cafe-TCR5.webp" alt="Hidangan ayam saus pedas khas Tota Cafe & Resto" loading="lazy">
+        <figcaption><b>Dapur Tota Cafe &amp; Resto</b> — hidangan andalan masakan Asian halal kami, dimasak saat dipesan.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/cafe-menu-makanan.webp" alt="Menu makanan Tota Cafe & Resto" loading="lazy">
+        <figcaption><b>Menu Makanan</b> — pilihan hidangan Asian halal yang pernah kami sajikan.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/cafe-menu-minuman.webp" alt="Menu minuman Tota Cafe & Resto" loading="lazy">
+        <figcaption><b>Menu Minuman</b> — teman santai untuk setiap hidangan dan acara.</figcaption>
+      </figure>
+    </div>
+
+    <div class="demand">
+      <h3>Orang Masih Mencari Tempat Ini</h3>
+      <p>Meski saat ini tidak beroperasi untuk umum, profil Google TOTA Cafe &amp; Resto tetap dicari masyarakat. Data laporan Google Business Profile bulan November 2026:</p>
+      <div class="dnums">
+        <div><b>917</b><span>kali profil dilihat</span></div>
+        <div><b>50</b><span>permintaan arah ke resto</span></div>
+        <div><b>32</b><span>permintaan arah ke kolam</span></div>
+      </div>
+      <p style="margin-top:16px;font-size:13px;color:#AFC8E8">Permintaan arah menunjukkan minat kunjungan, bukan jaminan jumlah pelanggan. Angka kolam renang dari profil Google Kolam Renang Tota, November 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section id="inventaris">
+  <div class="wrap">
+    <div class="kicker">Inventaris &amp; Ketentuan</div>
+    <h2>Yang Ikut Terpakai Selama Masa Sewa</h2>
+    <div class="grid c2">
+      <div class="card">
+        <h3>Inventaris Usaha</h3>
+        <ul class="tick">
+          <li><b>Sound system</b> — 2 speaker, mixer, set mic, paket musik kecil, gitar akustik</li>
+          <li><b>Peralatan dapur</b> — freezer besar &amp; sedang, kulkas besar, kulkas showcase, dispenser</li>
+          <li><b>Kasir</b> — mesin kasir + tablet dan laci kas</li>
+          <li><b>Keamanan &amp; internet</b> — CCTV 8 channel + server 1 TB, set WiFi Indihome</li>
+          <li><b>Area santai</b> — 2 set meja ayun</li>
+          <li>Set meja-kursi café bersifat <b>opsional</b></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Ketentuan Pokok</h3>
+        <ul class="tick">
+          <li>Masa sewa <b>5 tahun</b>, harga <b>flat Rp60 juta/tahun</b> tanpa kenaikan</li>
+          <li><b>Rp300 juta</b> lunas di muka saat serah terima + deposit <b>Rp15 juta</b></li>
+          <li>Seluruh <b>biaya operasional</b> selama masa sewa ditanggung penyewa</li>
+          <li>Kolam renang boleh <b>diperbaiki &amp; diaktifkan kembali</b> atas biaya penyewa</li>
+          <li>Untuk usaha yang <b>sah dan tertib</b> — bukan tempat hiburan seks, perjudian, atau narkoba</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note"><b>Catatan jujur:</b> dokumen <i>Penawaran &amp; Estimasi Sewa</i> dan <i>Rancangan Kontrak Sewa</i> kami saat ini masih berupa <b>rancangan untuk bahan diskusi</b>, bukan dokumen final yang mengikat. Detail lengkap, inventaris, dan ketentuan final dibahas bersama calon penyewa sebelum penandatanganan.</div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="kicker">Tanya Jawab</div>
+    <h2>Pertanyaan yang Sering Ditanyakan</h2>
+    <details><summary>Apakah bisa sewa 1 tahun dulu?</summary><p>Paket yang kami tawarkan adalah sewa jangka panjang 5 tahun dengan harga flat Rp60 juta/tahun. Harga flat ini yang membuat totalnya Rp300 juta di muka — tanpa kenaikan tahunan selama masa sewa.</p></details>
+    <details><summary>Apakah kolam renangnya bisa dioperasikan lagi?</summary><p>Bisa. Kolam renang saat ini non-operasional; penyewa boleh memperbaikinya dan mengaktifkannya kembali atas biaya sendiri, sesuai rancangan kontrak.</p></details>
+    <details><summary>Apakah inventarisnya termasuk?</summary><p>Ya, inventaris usaha yang tercantum di halaman ini ikut terpakai selama masa sewa. Daftar inventaris lengkap ada di dokumen penawaran &amp; rancangan kontrak — minta PDF-nya via WhatsApp.</p></details>
+    <details><summary>Bagaimana cara survei lokasi?</summary><p>Isi formulir minat sewa di bawah atau chat WhatsApp Admin. Sampaikan rencana usahamu, lalu kami atur jadwal survei dan kirimkan dokumen penawarannya.</p></details>
+  </div>
+</section>
+
+<section id="minat">
+  <div class="wrap">
+    <div class="kicker">Minat Sewa</div>
+    <h2>Sampaikan Minat Sewamu</h2>
+    <p class="sub">Isi formulir ini — minatmu tercatat di sistem Admin kami, lalu WhatsApp Admin terbuka dengan pesan yang sudah terformat rapi. Tinggal tekan kirim.</p>
+    <form id="form-sewa" novalidate>
+      <label>1. Nama Kamu <span class="req">WAJIB</span></label>
+      <input class="q-nama" type="text" placeholder="Contoh: Budi Santoso" autocomplete="name">
+      <label>2. Nomor WhatsApp Kamu <span class="req">WAJIB</span></label>
+      <input class="q-wa" type="tel" placeholder="Contoh: 0812-3456-7890" autocomplete="tel">
+      <label>3. Rencana Usaha di Tempat Ini <span class="req">WAJIB</span></label>
+      <input class="q-detail" type="text" placeholder="Contoh: Café &amp; resto keluarga + aktifkan kolam renang">
+      <label>4. Rencana Mulai Sewa</label>
+      <input class="q-tanggal" type="date">
+      <label>5. Pertanyaan / Hal yang Ingin Didiskusikan <span class="req">WAJIB</span></label>
+      <textarea class="q-brief" rows="4" placeholder="Contoh: Saya ingin survei lokasi minggu depan dan minta dokumen penawaran + rancangan kontraknya."></textarea>
+      <div class="summary q-summary"></div>
+      <button type="submit" class="btn btn-wa">Kirim Minat Sewa via WhatsApp</button>
+      <div class="val q-val"></div>
+      <div class="ok q-ok"></div>
+    </form>
+    <div class="cta-row">
+      <a class="btn btn-navy" href="https://wa.me/6281398020968?text=Halo%20Admin%20Sewa%20Tota%2C%20saya%20berminat%20menyewa%20Tota%20Cafe%20%26%20Resto%20%2B%20Kolam%20Renang%20(paket%205%20tahun%20Rp60%20juta%2Ftahun)." target="_blank" rel="noopener">WhatsApp Admin ID +62 813-9802-0968</a>
+      <a class="btn btn-navy" href="https://wa.me/818042136777?text=Halo%20Admin%20JP%20Sewa%20Tota%2C%20saya%20berminat%20menyewa%20Tota%20Cafe%20%26%20Resto%20%2B%20Kolam%20Renang." target="_blank" rel="noopener">WhatsApp Admin JP +81 80-4213-6777</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>Sewa Tota — Website Resmi Penyewaan Tota</b><br>
+    Tota Cafe &amp; Resto + Kolam Renang Tota · Paket sewa 5 tahun Rp60 juta/tahun flat · Total Rp300 juta di muka + deposit Rp15 juta<br>
+    WhatsApp Admin ID +62 813-9802-0968 · Admin JP +81 80-4213-6777 · Instagram @tota_caferesto<br>
+    <span style="color:#8FA9CC">Harga dan ketentuan di halaman ini mengikuti dokumen Penawaran &amp; Estimasi Sewa dan Rancangan Kontrak Sewa terbaru kami, yang masih berupa rancangan untuk bahan diskusi dan bukan dokumen final yang mengikat.</span>
+  </div>
+</footer>
+
+<a class="floatwa" href="#minat">Saya Minat Sewa</a>
+
+<script>
+(function(){
+  "use strict";
+  var ORDER_API_URL = "https://script.google.com/macros/s/AKfycbynkh6e1FeBdkkMjLV0yzYQOwWTPjOq3OY-96MnTZvBdxXUzqmFep6gubaeiehf9PyWMw/exec";
+  var ADMIN_WA = "6281398020968";
+  var form = document.getElementById("form-sewa");
+  function q(cls){ return form.querySelector("." + cls); }
+  function fmtTanggal(v){
+    if (!v) return "— (belum ditentukan)";
+    var p = v.split("-"); if (p.length !== 3) return v;
+    var d = new Date(Number(p[0]), Number(p[1])-1, Number(p[2]));
+    try { return new Intl.DateTimeFormat("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"}).format(d); }
+    catch(e){ return v; }
+  }
+  function buildSummary(){
+    var lines = [];
+    lines.push("Halo Admin Sewa Tota, saya berminat menyewa:");
+    lines.push("");
+    lines.push("Nama: " + (q("q-nama").value.trim() || "—"));
+    lines.push("WhatsApp: " + (q("q-wa").value.trim() || "—"));
+    lines.push("Layanan: Sewa Tota Cafe & Resto + Kolam Renang (paket 5 tahun, Rp60 juta/tahun, total Rp300 juta + deposit Rp15 juta)");
+    lines.push("Rencana usaha: " + (q("q-detail").value.trim() || "—"));
+    lines.push("Rencana mulai sewa: " + fmtTanggal(q("q-tanggal").value));
+    lines.push("");
+    lines.push("Pertanyaan / diskusi:");
+    lines.push(q("q-brief").value.trim() || "—");
+    return lines.join("\n");
+  }
+  function updateSummary(){ q("q-summary").textContent = buildSummary(); }
+  form.querySelectorAll("input, textarea").forEach(function(el){
+    el.addEventListener("input", updateSummary);
+    el.addEventListener("change", updateSummary);
+  });
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var nama = q("q-nama").value.trim();
+    var wa = q("q-wa").value.trim();
+    var detail = q("q-detail").value.trim();
+    var brief = q("q-brief").value.trim();
+    var val = q("q-val"), ok = q("q-ok");
+    val.classList.remove("show"); ok.classList.remove("show");
+    var missing = [];
+    if (!nama) missing.push("Nama");
+    if (!wa || wa.replace(/\D/g,"").length < 9) missing.push("Nomor WhatsApp yang valid");
+    if (!detail) missing.push("Rencana Usaha");
+    if (!brief) missing.push("Pertanyaan / diskusi");
+    if (missing.length){
+      val.textContent = "Masih ada isian wajib yang kosong: " + missing.join(", ") + ". Lengkapi dulu ya.";
+      val.classList.add("show");
+      val.scrollIntoView({behavior:"smooth", block:"center"});
+      return;
+    }
+    var payload = {
+      aksi: "order",
+      sumber: "Sewa",
+      nama: nama,
+      whatsapp: wa,
+      layanan: "Sewa Tota Cafe & Resto + Kolam Renang",
+      paket: detail,
+      tanggal: q("q-tanggal").value,
+      jumlah: "",
+      catatan: brief,
+      total: 315000000
+    };
+    try {
+      fetch(ORDER_API_URL, {
+        method: "POST", mode: "no-cors",
+        headers: { "Content-Type": "text/plain" },
+        body: JSON.stringify(payload)
+      }).catch(function(){});
+    } catch(err){}
+    ok.textContent = "Minat sewamu tercatat di sistem Admin (status: Baru). WhatsApp Admin sedang dibuka — tinggal tekan kirim di sana agar pesanmu diterima Admin.";
+    ok.classList.add("show");
+    window.open("https://wa.me/" + ADMIN_WA + "?text=" + encodeURIComponent(buildSummary()), "_blank", "noopener");
+  });
+  updateSummary();
+})();
+</script>
+</body>
+</html>
